@@ -24,7 +24,7 @@ export const booksData = [
     author: 'George Orwell',
     category: 'fiction',
     price: 350,
-    coverImage: 'src/public/images/books/1984.jpg',
+    coverImage: '/images/books/1984.jpg',
     rating: 4.8,
     reviews: 512,
     isNew: true,
